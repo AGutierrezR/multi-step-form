@@ -1,0 +1,71 @@
+body {
+  background-color: var(--bg-page);
+  color: var(--text-default);
+  font-family: var(--ff-body);
+  font-size: var(--fs-body-default);
+}
+
+:is(h1, h2, h3, h4, h5, h6) {
+  color: var(--text-brand-default);
+  font-family: var(--ff-heading);
+  text-wrap: balance
+}
+
+h2 {
+  font-size: var(--fs-heading-medium);
+}
+
+a[href] {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Forms */
+:is(input:not([type=checkbox], [type=radio], [type=color]), select, textarea) {
+  background: var(--bg-surface-default);
+  border: 1px solid var(--border-weak);
+  border-radius: var(--radius-default);
+  color: var(--text-default);
+  padding: var(--spacing-150);
+  width: 100%;
+
+  &::placeholder {
+    color: var(--text-placeholder);
+    font-weight: var(--fw-medium);
+    opacity: 1
+  }
+}
+
+label {
+  color: var(--label-brand-default);
+  font-size: var(--fs-label-default);
+  font-weight: var(--fw-medium);
+
+}
+
+label:has(input:is([type=radio], [type=checkbox])) {
+  align-items: baseline;
+  display: flex;
+  gap: var(--spacing-150);
+}
+
+label+input,
+label+textarea {
+  margin-block-start: var(--spacing-100);
+}
+
+fieldset {
+  border: none;
+}
+
+fieldset legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

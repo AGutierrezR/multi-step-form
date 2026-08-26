@@ -1,7 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
 
 :root {
-  --font-family: 'Ubuntu', sans-serif;
+  --ff-heading: 'Ubuntu', sans-serif;
+  --ff-body: 'Ubuntu', sans-serif;
+
+  --fs-heading-medium: 2rem;
+  --fs-body-default: 1rem;
+  --fs-label-default: 0.875rem;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
 
   --color-blue-950: hsl(213, 96%, 18%);
   --color-purple-600: hsl(243, 100%, 62%);
@@ -11,8 +20,30 @@
 
   --color-grey-500: hsl(231, 11%, 63%);
   --color-purple-200: hsl(229, 24%, 87%);
-  --color-blue-100: hsl(220, 100%, 97%);
-  --color-blue-50: hsl(228, 100%, 99%);
-  --color-white: hsl(0, 0%, 100%);
-}
+  --color-blue-100: hsl(218, 100%, 97%);
+  --color-blue-50: hsl(231, 100%, 99%);
+  --color-white: hsl(0, 100%, 100%);
 
+  --bg-page: var(--color-blue-100);
+
+  --bg-surface-default: var(--color-white);
+
+  --text-brand-default: var(--color-blue-950);
+  --text-default: var(--color-grey-500);
+
+  --text-placeholder: var(--color-grey-500);
+
+  --border-brand-weak: var(--color-blue-200);
+
+  --border-default: var(--color-grey-500);
+  --border-weak: var(--color-purple-200);
+
+  --radius-default: 4px;
+
+
+  --spacing-025: 0.125rem;
+  --spacing-050: 0.25rem;
+  --spacing-100: 0.50rem;
+  --spacing-150: 0.75rem;
+  --spacing-200: 1rem;
+}
