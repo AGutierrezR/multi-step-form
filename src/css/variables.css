@@ -47,3 +47,8 @@
   --spacing-150: 0.75rem;
   --spacing-200: 1rem;
 }
+
+:root {
+  --wrapper-width: clamp(20rem, 100%, 80rem);
+  --gutter: var(--spacing-200);
+}
