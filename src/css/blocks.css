@@ -9,6 +9,47 @@
   }
 }
 
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-025);
+  border-radius: var(--radius-default);
+  padding: var(--spacing-150);
+  border: 1px solid;
+}
+
+.button--primary {
+  background-color: var(--bg-brand-default);
+  color: var(--text-weakest);
+  border-color: var(--bg-brand-default);
+
+  &:hover {
+    background-color: var(--bg-brand-hover);
+  }
+}
+
+.button--secondary {
+  background-color: var(--bg-accent-default);
+  color: var(--text-weakest);
+  border-color: var(--bg-accent-default);
+
+  &:hover {
+    background-color: var(--bg-accent-hover);
+  }
+}
+
+.button--tertiary {
+  background-color: transparent;
+  color: var(--text-default);
+  border-color: transparent;
+  font-weight: var(--fw-medium);
+
+  &:hover {
+    color: var(--text-brand-default);
+  }
+}
+
 .wizard-signup {
   display: grid;
 }
@@ -59,4 +100,15 @@
   background-color: var(--bg-surface-default);
   padding: 1.5rem 1rem;
   border-radius: var(--spacing-150);
+}
+
+.wizard-form__footer {
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem;
+  background: var(--bg-surface-default)
 }
