@@ -1,0 +1,62 @@
+.page-bg-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  img {
+    width: 100%;
+  }
+}
+
+.wizard-signup {
+  display: grid;
+}
+
+.wizard-form__steps-indicator {
+  --form-step-number-size: 32px;
+
+  padding: 32px;
+
+  ol {
+    list-style: none;
+    counter-reset: step;
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-200);
+  }
+
+  li {
+    counter-increment: step;
+
+    &::before {
+      content: counter(step);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: var(--fs-body-sm);
+      width: var(--form-step-number-size);
+      height: var(--form-step-number-size);
+      border: 1px solid var(--border-weakest);
+      border-radius: var(--radius-full);
+      color: var(--text-weak);
+      font-weight: var(--fw-medium);
+    }
+
+    &[data-state="active"]::before {
+      background: var(--bg-brand-lighter);
+      border-color: var(--border-brand-weak);
+      color: var(--text-brand-default);
+    }
+
+    .wizard-form__steps-group {
+      display: none;
+    }
+  }
+}
+
+.wizard-form__steps {
+  background-color: var(--bg-surface-default);
+  padding: 1.5rem 1rem;
+  border-radius: var(--spacing-150);
+}

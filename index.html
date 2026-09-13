@@ -26,174 +26,178 @@
 <body>
 
   <main>
+    <div class="page-bg-pattern">
+      <img alt="" src="./assets/images/bg-sidebar-mobile.svg" />
+    </div>
+
     <div class="wrapper">
-      <div class="form-container">
-        <div class="l-sidebar">
-          <!-- Sidebar start -->
-          <div class="form-steps-indicator">
-            <ol>
-              <li>
-                Step 1
-                Your info
-              </li>
-
-              <li>
-                Step 2
-                Select plan
-              </li>
-
-              <li>
-                Step 3
-                Add-ons
-              </li>
-
-              <li>
-                Step 4
-                Summary
-              </li>
-            </ol>
-          </div>
-          <!-- Sidebar end -->
-          <div class="form-steps">
-            <form action="">
-
-              <!-- Step 1 start -->
-              <div>
-                <h2>Personal info</h2>
-                <p>Please provide your name, email address, and phone number.</p>
-
-                - <label>Name</label>
-                - <input placeholder="e.g. Stephen King" required />
-                + <label for="name">Name</label>
-                + <input id="name" autocomplete="given-name" placeholder="e.g. Stephen King" required />
-
-                - <label>Email Address</label>
-                - <input placeholder="e.g. stephenking@lorem.com" required />
-                + <label for="email">Email Address</label>
-                + <input id="email" autocomplete="email" placeholder="e.g. stephenking@lorem.com" required />
-
-                - <label>Phone Number</label>
-                - <input placeholder="e.g. +1 234 567 890" required />
-                + <label for="phone"">Phone Number</label>
-+              <input id=" phone" autocomplete="tel" placeholder="e.g. +1 234 567 890" required />
-
-                <button>Next Step</button>
+      <div class="wizard-signup">
+        <!-- Sidebar start -->
+        <div class="wizard-form__steps-indicator">
+          <ol>
+            <li data-state="active">
+              <div class="wizard-form__steps-group">
+                <span>Step 1</span>
+                <p>Your info</p>
               </div>
-              <!-- Step 1 end -->
+            </li>
 
-              <!-- Step 2 start -->
-              <div>
-                <h2>Select your plan</h2>
-                <p>You have the option of monthly or yearly billing.</p>
-
-                <fieldset>
-                  <legend>Plan</legend>
-                  <label>
-                    <input type="radio" name="plan">
-                    <div>
-                      Arcade
-                      $9/mo
-                    </div>
-                  </label>
-
-                  <label>
-
-                    <input type="radio" name="plan">
-                    <div>
-                      Advanced
-                      $12/mo
-                    </div>
-                  </label>
-
-                  <label>
-                    <input type="radio" name="plan">
-                    <div>
-                      Pro
-                      $15/mo
-                    </div>
-                  </label>
-                </fieldset>
-
-                <fieldset class="billing-cycle">
-                  <legend>Billing cycle</legend>
-                  <label for="monthly-billing">Monthly</label>
-                  <input type="radio" id="monthly-billing" name="billing-cycle" checked>
-                  <input type="radio" id="yearly-billing" name="billing-cycle">
-                  <label for="yearly-billing">Yearly</label>
-                </fieldset>
-
-                <button>Go Back</button>
-                <button>Next Step</button>
+            <li>
+              <div class="wizard-form__steps-group">
+                <span>Step 2</span>
+                <p>Select plan</p>
               </div>
-              <!-- Step 2 end -->
+            </li>
 
-              <!-- Step 3 start -->
-              <div>
-                <h2>Pick add-ons</h2>
-                <p>Add-ons help enhance your gaming experience.</p>
-
-                <fieldset>
-                  <legend>Add-ons</legend>
-                  <label>
-                    <input type="checkbox">
-                    <div>
-                      Online service
-                      Access to multiplayer games
-                      +$1/mo
-                    </div>
-                  </label>
-
-                  <label>
-                    <input type="checkbox">
-                    <div>
-                      Larger storage
-                      Extra 1TB of cloud save
-                      +$2/mo
-                    </div>
-                  </label>
-
-                  <label>
-                    <input type="checkbox">
-                    <div>
-                      Customizable Profile
-                      Custom theme on your profile
-                      +$2/mo
-                    </div>
-                  </label>
-                </fieldset>
-
-                <button>Go Back</button>
-                <button>Next Step</button>
+            <li>
+              <div class="wizard-form__steps-group">
+                <span>Step 3</span>
+                <p>Add-ons</p>
               </div>
-              <!-- Step 3 end -->
+            </li>
 
-              <!-- Step 4 start -->
-              <div>
-                <h2>Finishing up</h2>
-                <p>Double-check everything looks OK before confirming.</p>
-
-                <!-- Dynamically add subscription and add-on selections here -->
-
-                <div>Total (per month/year)</div>
-
-                <button>Go Back</button>
-                <button>Confirm</button>
+            <li>
+              <div class="wizard-form__steps-group">
+                <span>Step 4</span>
+                <p>Summary</p>
               </div>
-              <!-- Step 4 end -->
+            </li>
+          </ol>
+        </div>
+        <!-- Sidebar end -->
+        <div class="wizard-form__steps">
+          <form action="">
 
-              <!-- Step 5 start -->
-              <div>
-                <h2>Thank you!</h2>
+            <!-- Step 1 start -->
+            <div>
+              <h2>Personal info</h2>
+              <p>Please provide your name, email address, and phone number.</p>
 
-                <p>
-                  Thanks for confirming your subscription! We hope you have fun
-                  using our platform. If you ever need support, please feel free
-                  to email us at <a href="mailto:support@loremgaming.com">support@loremgaming.com</a>.
-                </p>
-              </div>
-              <!-- Step 5 end -->
-            </form>
-          </div>
+              <label for="name">Name</label>
+              <input id="name" autocomplete="given-name" placeholder="e.g. Stephen King" required />
+
+              <label for="email">Email Address</label>
+              <input id="email" autocomplete="email" placeholder="e.g. stephenking@lorem.com" required />
+
+              <label for="phone"">Phone Number</label>
+              <input id=" phone" autocomplete="tel" placeholder="e.g. +1 234 567 890" required />
+
+              <button>Next Step</button>
+            </div>
+            <!-- Step 1 end -->
+
+            <!-- Step 2 start -->
+            <div>
+              <h2>Select your plan</h2>
+              <p>You have the option of monthly or yearly billing.</p>
+
+              <fieldset>
+                <legend>Plan</legend>
+                <label>
+                  <input type="radio" name="plan">
+                  <div>
+                    Arcade
+                    $9/mo
+                  </div>
+                </label>
+
+                <label>
+
+                  <input type="radio" name="plan">
+                  <div>
+                    Advanced
+                    $12/mo
+                  </div>
+                </label>
+
+                <label>
+                  <input type="radio" name="plan">
+                  <div>
+                    Pro
+                    $15/mo
+                  </div>
+                </label>
+              </fieldset>
+
+              <fieldset class="billing-cycle">
+                <legend>Billing cycle</legend>
+                <label for="monthly-billing">Monthly</label>
+                <input type="radio" id="monthly-billing" name="billing-cycle" checked>
+                <input type="radio" id="yearly-billing" name="billing-cycle">
+                <label for="yearly-billing">Yearly</label>
+              </fieldset>
+
+              <button>Go Back</button>
+              <button>Next Step</button>
+            </div>
+            <!-- Step 2 end -->
+
+            <!-- Step 3 start -->
+            <div>
+              <h2>Pick add-ons</h2>
+              <p>Add-ons help enhance your gaming experience.</p>
+
+              <fieldset>
+                <legend>Add-ons</legend>
+                <label>
+                  <input type="checkbox">
+                  <div>
+                    Online service
+                    Access to multiplayer games
+                    +$1/mo
+                  </div>
+                </label>
+
+                <label>
+                  <input type="checkbox">
+                  <div>
+                    Larger storage
+                    Extra 1TB of cloud save
+                    +$2/mo
+                  </div>
+                </label>
+
+                <label>
+                  <input type="checkbox">
+                  <div>
+                    Customizable Profile
+                    Custom theme on your profile
+                    +$2/mo
+                  </div>
+                </label>
+              </fieldset>
+
+              <button>Go Back</button>
+              <button>Next Step</button>
+            </div>
+            <!-- Step 3 end -->
+
+            <!-- Step 4 start -->
+            <div>
+              <h2>Finishing up</h2>
+              <p>Double-check everything looks OK before confirming.</p>
+
+              <!-- Dynamically add subscription and add-on selections here -->
+
+              <div>Total (per month/year)</div>
+
+              <button>Go Back</button>
+              <button>Confirm</button>
+            </div>
+            <!-- Step 4 end -->
+
+            <!-- Step 5 start -->
+            <div>
+              <h2>Thank you!</h2>
+
+              <p>
+                Thanks for confirming your subscription! We hope you have fun
+                using our platform. If you ever need support, please feel free
+                to email us at <a href="mailto:support@loremgaming.com">support@loremgaming.com</a>.
+              </p>
+            </div>
+            <!-- Step 5 end -->
+          </form>
         </div>
       </div>
     </div>

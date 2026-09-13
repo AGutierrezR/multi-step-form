@@ -6,6 +6,7 @@
 
   --fs-heading-medium: 2rem;
   --fs-body-default: 1rem;
+  --fs-body-sm: 1rem;
   --fs-label-default: 0.875rem;
 
   --fw-normal: 400;
@@ -27,9 +28,11 @@
   --bg-page: var(--color-blue-100);
 
   --bg-surface-default: var(--color-white);
+  --bg-brand-lighter: var(--color-blue-200);
 
   --text-brand-default: var(--color-blue-950);
   --text-default: var(--color-grey-500);
+  --text-weak: var(--color-purple-200);
 
   --text-placeholder: var(--color-grey-500);
 
@@ -37,8 +40,11 @@
 
   --border-default: var(--color-grey-500);
   --border-weak: var(--color-purple-200);
+  --border-weakest: var(--color-white);
 
   --radius-default: 4px;
+  --radius-150: 12px;
+  --radius-full: 100%;
 
 
   --spacing-025: 0.125rem;

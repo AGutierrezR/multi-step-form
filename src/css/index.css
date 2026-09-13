@@ -2,4 +2,5 @@
 @import "./variables.css";
 @import "./global.css";
 
+@import "./blocks.css";
 @import "./compositions.css";
