@@ -60,6 +60,8 @@
   --spacing-100: 0.50rem;
   --spacing-150: 0.75rem;
   --spacing-200: 1rem;
+  --spacing-250: 1.25rem;
+  --spacing-300: 1.5rem;
 }
 
 :root {

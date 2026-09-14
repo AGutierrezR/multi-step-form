@@ -12,3 +12,16 @@
   padding-right: var(--gutter);
   position: relative;
 }
+
+[class^='stack'] > * {
+  margin-block: 0;
+}
+
+.stack-large > * + * {
+  margin-block-start: var(--spacing-300)
+}
+
+.stack-default > * + * {
+  margin-block-start: var(--spacing-200)
+}
+

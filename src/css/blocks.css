@@ -98,7 +98,7 @@
 
 .wizard-form__steps {
   background-color: var(--bg-surface-default);
-  padding: 1.5rem 1rem;
+  padding: 2rem 1rem;
   border-radius: var(--spacing-150);
 }
 

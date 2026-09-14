@@ -49,11 +49,6 @@ label:has(input:is([type=radio], [type=checkbox])) {
   gap: var(--spacing-150);
 }
 
-label+input,
-label+textarea {
-  margin-block-start: var(--spacing-100);
-}
-
 fieldset {
   border: none;
 }
