@@ -112,3 +112,48 @@
   padding: 1rem;
   background: var(--bg-surface-default)
 }
+
+.radio-input {
+  clip: rect(0 0 0 0);
+  -webkit-clip-path: inset(100%);
+  clip-path: inset(100%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.radio-tile {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  padding: 1rem 0.75rem;
+  border: 1px solid var(--border-weak);
+  border-radius: var(--radius-150);
+  gap: 1rem;
+  align-items: center;
+}
+
+.radio-input:hover + .radio-tile {
+  border-color: var(--bg-accent-default);
+}
+
+.radio-input:checked + .radio-tile {
+  border-color: var(--bg-accent-default);
+  background: var(--bg-accent-weak);
+}
+
+.radio-input:focus-visible + .radio-tile {
+  border-color: blue;
+  outline: -webkit-focus-ring-color auto 1px;
+  outline-offset: 2px;
+}
+
+.radio-tile__plan, .radio-tile__price {
+  display: block;
+  font-weight: var(--fw-medium);
+}
+
+.radio-tile__price {
+  color: var(--text-default)
+}

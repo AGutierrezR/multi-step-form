@@ -35,6 +35,7 @@
 
   --bg-accent-default: var(--color-purple-600);
   --bg-accent-hover: hsl(from var(--bg-accent-default) h s calc(l + 10));
+  --bg-accent-weak: hsla(from var(--bg-accent-default) h s l / 0.05);
 
   --text-brand-default: var(--color-blue-950);
   --text-brand-light: var(--color-blue-300);

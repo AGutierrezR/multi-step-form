@@ -43,11 +43,11 @@ label {
 
 }
 
-label:has(input:is([type=radio], [type=checkbox])) {
-  align-items: baseline;
-  display: flex;
-  gap: var(--spacing-150);
-}
+/* label:has(input:is([type=radio], [type=checkbox])) { */
+/*   align-items: baseline; */
+/*   display: flex; */
+/*   gap: var(--spacing-150); */
+/* } */
 
 fieldset {
   border: none;
