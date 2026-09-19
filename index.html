@@ -88,7 +88,7 @@
 
                 <div>
                   <label for="phone"">Phone Number</label>
-                  <input id="phone" autocomplete="tel" placeholder="e.g. +1 234 567 890" required />
+                  <input id=" phone" autocomplete="tel" placeholder="e.g. +1 234 567 890" required />
                 </div>
               </div>
 
@@ -139,14 +139,17 @@
                 </label>
               </fieldset>
 
-              <fieldset class="billing-cycle">
-                <legend>Billing cycle</legend>
-                <label for="monthly-billing">Monthly</label>
-                <input type="radio" id="monthly-billing" name="billing-cycle" checked>
-                <input type="radio" id="yearly-billing" name="billing-cycle">
-                <label for="yearly-billing">Yearly</label>
-              </fieldset>
-
+              <div class="switch-container">
+                <label class="switch">
+                  <span>Monthly</span>
+                  <input type="checkbox" role="switch" class="switch-input"
+                    aria-label="Toggle billing frequency, currently Monthly">
+                  <span class="switch-track">
+                    <span class="switch-thumb"></span>
+                  </span>
+                  <span>Yearly</span>
+                </label>
+              </div>
             </div>
             <!-- Step 2 end -->
 

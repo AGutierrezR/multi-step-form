@@ -18,7 +18,6 @@
   --color-blue-300: hsl(228, 100%, 84%);
   --color-blue-200: hsl(206, 94%, 87%);
   --color-red-500: hsl(354, 84%, 57%);
-
   --color-grey-500: hsl(231, 11%, 63%);
   --color-purple-200: hsl(229, 24%, 87%);
   --color-blue-100: hsl(218, 100%, 97%);
@@ -28,6 +27,7 @@
   --bg-page: var(--color-blue-100);
 
   --bg-surface-default: var(--color-white);
+  --bg-surface-on-white: var(--color-blue-50);
   --bg-brand-default: var(--color-blue-950);
   --bg-brand-hover: hsl(from var(--bg-brand-default) h s calc(l + 10));
   --bg-brand-light: var(--color-blue-300);
@@ -35,7 +35,7 @@
 
   --bg-accent-default: var(--color-purple-600);
   --bg-accent-hover: hsl(from var(--bg-accent-default) h s calc(l + 10));
-  --bg-accent-weak: hsla(from var(--bg-accent-default) h s l / 0.05);
+  --bg-accent-weak: var(--color-blue-50);
 
   --text-brand-default: var(--color-blue-950);
   --text-brand-light: var(--color-blue-300);
@@ -46,7 +46,6 @@
   --text-placeholder: var(--color-grey-500);
 
   --border-brand-weak: var(--color-blue-200);
-
   --border-default: var(--color-grey-500);
   --border-weak: var(--color-purple-200);
   --border-weakest: var(--color-white);
@@ -54,7 +53,6 @@
   --radius-default: 4px;
   --radius-150: 12px;
   --radius-full: 100%;
-
 
   --spacing-025: 0.125rem;
   --spacing-050: 0.25rem;
