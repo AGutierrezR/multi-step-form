@@ -13,15 +13,20 @@
   position: relative;
 }
 
+[class^='stack'] {
+  display: flex;
+  flex-direction: column;
+}
+
 [class^='stack'] > * {
   margin-block: 0;
 }
 
-.stack-large > * + * {
-  margin-block-start: var(--spacing-300)
+.stack-large {
+  gap: var(--spacing-300);
 }
 
-.stack-default > * + * {
-  margin-block-start: var(--spacing-200)
+.stack-default {
+  gap: var(--spacing-200)
 }
 

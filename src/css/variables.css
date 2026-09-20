@@ -6,7 +6,8 @@
 
   --fs-heading-medium: 2rem;
   --fs-body-default: 1rem;
-  --fs-body-sm: 1rem;
+  --fs-body-sm: 0.875rem;
+  --fs-body-xs: 0.75rem;
   --fs-label-default: 0.875rem;
 
   --fw-normal: 400;

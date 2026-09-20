@@ -113,7 +113,7 @@
   background: var(--bg-surface-default)
 }
 
-.radio-input {
+.radio-input, .checkbox-input {
   clip: rect(0 0 0 0);
   -webkit-clip-path: inset(100%);
   clip-path: inset(100%);
@@ -124,7 +124,8 @@
   width: 1px;
 }
 
-.radio-tile {
+.radio-tile,
+.checkbox-tile {
   display: grid;
   grid-template-columns: auto 1fr;
   padding: 1rem 0.75rem;
@@ -134,16 +135,16 @@
   align-items: center;
 }
 
-.radio-input:hover+.radio-tile {
+:is(.radio-input, .checkbox-input):hover+ :is(.radio-tile, .checkbox-tile) {
   border-color: var(--bg-accent-default);
 }
 
-.radio-input:checked+.radio-tile {
+:is(.radio-input, .checkbox-input):checked+:is(.radio-tile, .checkbox-tile) {
   border-color: var(--bg-accent-default);
   background: var(--bg-accent-weak);
 }
 
-.radio-input:focus-visible+.radio-tile {
+:is(.radio-input, .checkbox-input):focus-visible+:is(.radio-input, .checkbox-tile) {
   border-color: blue;
   outline: -webkit-focus-ring-color auto 1px;
   outline-offset: 2px;
@@ -219,3 +220,70 @@
     outline-offset: 2px;
   }
 }
+
+.input-tile {
+  padding: 1rem;
+  border: 1px solid var(--border-weak);
+  border-radius: var(--radius-150);
+  gap: 1rem;
+  align-items: center;
+}
+
+input:hover+.input-tile {
+  border-color: var(--bg-accent-default);
+}
+
+input:checked+.input-tile {
+  border-color: var(--bg-accent-default);
+  background: var(--bg-accent-weak);
+}
+
+input:focus-visible+.input-tile {
+  border-color: blue;
+  outline: -webkit-focus-ring-color auto 1px;
+  outline-offset: 2px;
+}
+
+.input-tile[data-type="checkbox"] {
+  display: flex;
+}
+
+.input-tile__content {
+  margin-right: auto;
+
+  > :nth-child(2) {
+    margin-top: var(--spacing-050);
+    color: var(--text-default);
+    font-size: var(--fs-body-xs);
+  }
+}
+
+.input-tile__checkbox {
+  --size: 21px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 4px;
+  border: 2px solid var(--border-weak);
+  display: grid;
+  place-items: center;
+  transition: border-color .25s, background .25s;
+
+  &:after {
+    content: url(../../assets/images/icon-checkmark.svg);
+    opacity: 0;
+  }
+}
+
+input:checked+.input-tile .input-tile__checkbox {
+  border-color: var(--bg-accent-default);
+  background: var(--bg-accent-default);
+
+  &:after {
+    opacity: 1;
+  }
+}
+
+.addon-price {
+  color: var(--bg-accent-default);
+}
+
