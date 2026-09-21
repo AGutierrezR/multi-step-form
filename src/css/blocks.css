@@ -310,3 +310,8 @@ input:checked+.input-tile .input-tile__checkbox {
   font-weight: var(--fw-bold);
   color: var(--bg-accent-default);
 }
+
+.thank-you {
+  text-align: center;
+  padding-block: 40px;
+}
