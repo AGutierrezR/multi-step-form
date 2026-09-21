@@ -96,7 +96,7 @@
             <!-- Step 1 end -->
 
             <!-- Step 2 start -->
-            <div class="stack-large">
+            <div hidden class="stack-large">
               <div class="stack-default">
                 <h2>Select your plan</h2>
                 <p>You have the option of monthly or yearly billing.</p>
@@ -154,7 +154,7 @@
             <!-- Step 2 end -->
 
             <!-- Step 3 start -->
-            <div class="stack-large">
+            <div hidden class="stack-large">
               <div class="stack-default">
                 <h2>Pick add-ons</h2>
                 <p>Add-ons help enhance your gaming experience.</p>
@@ -203,13 +203,41 @@
             <!-- Step 3 end -->
 
             <!-- Step 4 start -->
-            <div hidden>
-              <h2>Finishing up</h2>
-              <p>Double-check everything looks OK before confirming.</p>
+            <div class="stack-large">
+              <div class="stack-default">
+                <h2>Finishing up</h2>
+                <p>Double-check everything looks OK before confirming.</p>
+              </div>
 
-              <!-- Dynamically add subscription and add-on selections here -->
+              <div class="summary">
+                <div class="stack-default summary__detail">
 
-              <div>Total (per month/year)</div>
+                  <div class="summary__plan">
+                    <div class="repel">
+                      <div class="summary__plan-description">Arcane (Monthly)</div>
+                      <div class="summary__plan-price">+$10</div>
+                    </div>
+                  </div>
+
+                  <hr class="stack-exception">
+                  <div class="repel">
+                    <div class="summary__addons-description">Online service</div>
+                    <div class="summary__addons-price">+$10</div>
+                  </div>
+                  <div class="repel">
+                    <div class="summary__addons-description">Larger storage</div>
+                    <div class="summary__addons-price">+$20</div>
+                  </div>
+
+                </div>
+
+                <!-- Dynamically add subscription and add-on selections here -->
+
+                <div class="repel summary__total">
+                  <span>Total (per month/year)</span>
+                  <span class="summary__total-price">Total</span>
+                </div>
+              </div>
             </div>
             <!-- Step 4 end -->
 

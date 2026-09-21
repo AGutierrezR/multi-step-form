@@ -98,7 +98,7 @@
 
 .wizard-form__steps {
   background-color: var(--bg-surface-default);
-  padding: 2rem 1rem;
+  padding: 2rem 1.5rem;
   border-radius: var(--spacing-150);
 }
 
@@ -287,3 +287,26 @@ input:checked+.input-tile .input-tile__checkbox {
   color: var(--bg-accent-default);
 }
 
+.summary__detail {
+  background-color: var(--bg-surface-on-white);
+  padding: 1rem;
+}
+
+.summary__plan {
+  color: var(--text-brand-default);
+  font-weight: var(--fw-bold);
+}
+
+.summary__addons-price {
+  font-weight: var(--fw-medium) ;
+  color: var(--text-brand-default);
+}
+
+.summary__total {
+  padding: 1rem;
+}
+
+.summary__total-price {
+  font-weight: var(--fw-bold);
+  color: var(--bg-accent-default);
+}

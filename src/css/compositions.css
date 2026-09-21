@@ -13,20 +13,37 @@
   position: relative;
 }
 
-[class^='stack'] {
+.stack
+
+[class*='stack'] {
   display: flex;
   flex-direction: column;
 }
 
-[class^='stack'] > * {
+[class*='stack'] > * {
   margin-block: 0;
 }
 
-.stack-large {
-  gap: var(--spacing-300);
+.stack-large > * + * {
+  margin-top: var(--spacing-300);
 }
 
-.stack-default {
-  gap: var(--spacing-200)
+.stack-default > * + * {
+  margin-top: var(--spacing-200)
 }
 
+.stack-exception,
+.stack-exception + * {
+  margin-top: var(--spacing-150);
+}
+
+.repel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: var(--repel-vertical-alignment, center);
+}
+
+.repel[data-nowrap] {
+  flex-wrap: nowrap;
+}

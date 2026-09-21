@@ -67,6 +67,14 @@ fieldset legend {
   border: 0;
 }
 
+hr {
+  height: 1px;
+  background-color: var(--border-weak);
+  border: none;
+  /* border-color: currentColor; */
+  /* border-style: solid; */
+}
+
 [hidden] {
   display: none !important;
 }
