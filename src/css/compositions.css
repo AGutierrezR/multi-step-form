@@ -13,14 +13,13 @@
   position: relative;
 }
 
-.stack
 
-[class*='stack'] {
+.stack-default, .stack-large {
   display: flex;
-  flex-direction: column;
+  flex-direction: column
 }
 
-[class*='stack'] > * {
+:is(.stack-default, .stack-large) > * {
   margin-block: 0;
 }
 
@@ -30,6 +29,10 @@
 
 .stack-default > * + * {
   margin-top: var(--spacing-200)
+}
+
+.stack-small > * + * {
+  margin-top: var(--spacing-100);
 }
 
 .stack-exception,
