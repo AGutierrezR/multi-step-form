@@ -97,6 +97,7 @@
 }
 
 .wizard-form__steps {
+  container-type: inline-size;
   background-color: var(--bg-surface-default);
   padding: 2rem 1.5rem;
   border-radius: var(--spacing-150);
@@ -291,6 +292,25 @@ input:checked+.input-tile .input-tile__checkbox {
 
   &:after {
     opacity: 1;
+  }
+}
+
+.plan-picker {
+  display: grid;
+  gap: 1rem;
+
+  .input-tile[data-type="radio"] {
+    display: flex;
+  }
+
+  @container (min-width: 520px) {
+    grid-template-columns: repeat(3, 1fr);
+
+    .input-tile[data-type="radio"] {
+      flex-direction: column;
+      align-items: start;
+      gap: 2.5rem;
+    }
   }
 }
 
