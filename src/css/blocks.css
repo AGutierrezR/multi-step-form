@@ -113,7 +113,8 @@
   background: var(--bg-surface-default)
 }
 
-.radio-input, .checkbox-input {
+.radio-input,
+.checkbox-input {
   clip: rect(0 0 0 0);
   -webkit-clip-path: inset(100%);
   clip-path: inset(100%);
@@ -248,8 +249,18 @@ input:focus-visible+.input-tile {
   display: flex;
 }
 
+.input-tile__description {
+  display: flex;
+  width: 100%;
+}
+
 .input-tile__content {
   margin-right: auto;
+
+  .input-tile[data-type="radio"] & {
+    display: flex;
+    flex-direction: column;
+  }
 
   > :nth-child(2) {
     margin-top: var(--spacing-050);
@@ -298,7 +309,7 @@ input:checked+.input-tile .input-tile__checkbox {
 }
 
 .summary__addons-price {
-  font-weight: var(--fw-medium) ;
+  font-weight: var(--fw-medium);
   color: var(--text-brand-default);
 }
 
@@ -310,6 +321,7 @@ input:checked+.input-tile .input-tile__checkbox {
   font-weight: var(--fw-bold);
   color: var(--bg-accent-default);
 }
+
 
 .thank-you {
   text-align: center;
