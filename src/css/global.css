@@ -67,6 +67,12 @@ fieldset legend {
   border: 0;
 }
 
+/* exception for flow or stack layouts */
+legend,
+legend+* {
+  margin-top: 0 !important;
+}
+
 hr {
   height: 1px;
   background-color: var(--border-weak);
