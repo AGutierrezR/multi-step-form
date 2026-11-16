@@ -7,6 +7,10 @@
   img {
     width: 100%;
   }
+
+  @media (width > 768px) {
+    display: none;
+  }
 }
 
 .button {
@@ -60,12 +64,27 @@
 
 .wizard-signup {
   display: grid;
+  max-width: 940px;
+  margin-inline: auto;
+
+  @media (width > 768px) {
+    grid-template-columns: auto 1fr;
+    background: white;
+    border-radius: var(--spacing-150);
+  }
 }
 
 .wizard-form__steps-indicator {
   --form-step-number-size: 32px;
+  display: grid;
 
   padding: 32px;
+
+  @media (width > 768px) {
+    padding: 0;
+    padding-left: 1rem;
+    padding-block: 1rem;
+  }
 
   ol {
     list-style: none;
@@ -73,6 +92,10 @@
     display: flex;
     justify-content: center;
     gap: var(--spacing-200);
+
+    @media (width > 768px) {
+      flex-direction: column;
+    }
   }
 
   li {
@@ -102,6 +125,23 @@
       display: none;
     }
   }
+
+  >* {
+    grid-area: 1 / 1;
+  }
+
+  .wizard-form__steps-indicator-pattern {
+    display: none;
+
+    img {
+      display: block;
+    }
+
+    @media (width > 768px) {
+      display: block;
+
+    }
+  }
 }
 
 .wizard-form__steps {
@@ -109,6 +149,41 @@
   background-color: var(--bg-surface-default);
   padding: 2rem 1.5rem;
   border-radius: var(--spacing-150);
+
+  display: flex;
+  flex-direction: column;
+  
+
+  @media (width > 768px) {
+    padding-inline: 100px;
+    padding-top: 3.5rem;
+  }
+
+  form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.wizard-form__step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+  >*+* {
+    margin-top: var(--spacing-300);
+  }
+
+  @media (width > 768px) {
+    .wizard-form__body {
+      margin-top: 2.5rem;
+    }
+
+    .wizard-form__footer {
+      margin-top: auto
+    }
+  }
 }
 
 .wizard-form__footer {
@@ -119,7 +194,12 @@
   left: 0;
   right: 0;
   padding: 1rem;
-  background: var(--bg-surface-default)
+  background: var(--bg-surface-default);
+
+  @media (width > 768px) {
+    position: relative;
+    padding: 0;
+  }
 }
 
 .radio-input,
@@ -311,7 +391,7 @@ input:checked+.input-tile .input-tile__checkbox {
     display: flex;
   }
 
-  @container (min-width: 520px) {
+  @container (min-width: 450px) {
     grid-template-columns: repeat(3, 1fr);
 
     .input-tile[data-type="radio"] {
