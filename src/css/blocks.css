@@ -50,6 +50,14 @@
   }
 }
 
+.button--next {
+  margin-left: auto;
+}
+
+.button--prev {
+  margin-right: auto;
+}
+
 .wizard-signup {
   display: grid;
 }
