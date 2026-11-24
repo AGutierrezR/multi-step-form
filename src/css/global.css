@@ -8,14 +8,16 @@ body {
 :is(h1, h2, h3, h4, h5, h6) {
   color: var(--text-brand-default);
   font-family: var(--ff-heading);
-  text-wrap: balance
+  text-wrap: balance;
 }
 
 h2 {
   font-size: var(--fs-heading-medium);
 }
 
-p { text-wrap: initial; }
+p {
+  text-wrap: initial;
+}
 
 a[href] {
   color: inherit;
@@ -23,7 +25,7 @@ a[href] {
 }
 
 /* Forms */
-:is(input:not([type=checkbox], [type=radio], [type=color]), select, textarea) {
+:is(input:not([type='checkbox'], [type='radio'], [type='color']), select, textarea) {
   background: var(--bg-surface-default);
   border: 1px solid var(--border-weak);
   border-radius: var(--radius-default);
@@ -34,7 +36,7 @@ a[href] {
   &::placeholder {
     color: var(--text-placeholder);
     font-weight: var(--fw-medium);
-    opacity: 1
+    opacity: 1;
   }
 }
 
@@ -42,7 +44,6 @@ label {
   color: var(--label-brand-default);
   font-size: var(--fs-label-default);
   font-weight: var(--fw-medium);
-
 }
 
 /* label:has(input:is([type=radio], [type=checkbox])) { */
@@ -69,7 +70,7 @@ fieldset legend {
 
 /* exception for flow or stack layouts */
 legend,
-legend+* {
+legend + * {
   margin-top: 0 !important;
 }
 

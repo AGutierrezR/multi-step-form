@@ -13,10 +13,10 @@
   position: relative;
 }
 
-
-.stack-default, .stack-large {
+.stack-default,
+.stack-large {
   display: flex;
-  flex-direction: column
+  flex-direction: column;
 }
 
 :is(.stack-default, .stack-large) > * {
@@ -28,7 +28,7 @@
 }
 
 .stack-default > * + * {
-  margin-top: var(--spacing-200)
+  margin-top: var(--spacing-200);
 }
 
 .stack-small > * + * {

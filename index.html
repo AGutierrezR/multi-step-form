@@ -1,292 +1,321 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- displays site properly based on user's device -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <title>Frontend Mentor | Multi-step form</title>
 
-  <title>Frontend Mentor | Multi-step form</title>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution {
-      font-size: 0.6875rem;
-      text-align: center;
-    }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
 
-    .attribution a {
-      color: hsl(228, 45%, 44%);
-    }
-  </style>
-</head>
+  <body>
+    <main>
+      <div class="page-bg-pattern">
+        <img alt="" src="./assets/images/bg-sidebar-mobile.svg" />
+      </div>
 
-<body>
+      <div class="wrapper">
+        <div class="wizard-signup">
+          <!-- Sidebar start -->
+          <div class="wizard-form__steps-indicator">
+            <div class="wizard-form__steps-indicator-pattern">
+              <img alt="" src="./assets/images/bg-sidebar-desktop.svg" />
+            </div>
+            <ol>
+              <li data-state="active">
+                <div class="wizard-form__steps-group">
+                  <span>Step 1</span>
+                  <p>Your info</p>
+                </div>
+              </li>
 
-  <main>
-    <div class="page-bg-pattern">
-      <img alt="" src="./assets/images/bg-sidebar-mobile.svg" />
-    </div>
+              <li>
+                <div class="wizard-form__steps-group">
+                  <span>Step 2</span>
+                  <p>Select plan</p>
+                </div>
+              </li>
 
-    <div class="wrapper">
-      <div class="wizard-signup">
-        <!-- Sidebar start -->
-        <div class="wizard-form__steps-indicator">
-          <div class="wizard-form__steps-indicator-pattern">
-            <img alt="" src="./assets/images/bg-sidebar-desktop.svg" />
+              <li>
+                <div class="wizard-form__steps-group">
+                  <span>Step 3</span>
+                  <p>Add-ons</p>
+                </div>
+              </li>
+
+              <li>
+                <div class="wizard-form__steps-group">
+                  <span>Step 4</span>
+                  <p>Summary</p>
+                </div>
+              </li>
+            </ol>
           </div>
-          <ol>
-            <li data-state="active">
-              <div class="wizard-form__steps-group">
-                <span>Step 1</span>
-                <p>Your info</p>
-              </div>
-            </li>
-
-            <li>
-              <div class="wizard-form__steps-group">
-                <span>Step 2</span>
-                <p>Select plan</p>
-              </div>
-            </li>
-
-            <li>
-              <div class="wizard-form__steps-group">
-                <span>Step 3</span>
-                <p>Add-ons</p>
-              </div>
-            </li>
-
-            <li>
-              <div class="wizard-form__steps-group">
-                <span>Step 4</span>
-                <p>Summary</p>
-              </div>
-            </li>
-          </ol>
-
-        </div>
-        <!-- Sidebar end -->
-        <div class="wizard-form__steps">
-          <form action="">
-
-            <!-- Step 1 start -->
-            <div class="wizard-form__step">
-              <div class="stack-default">
-                <h2>Personal info</h2>
-                <p>Please provide your name, email address, and phone number.</p>
-              </div>
-
-              <div class="wizard-form__body stack-default">
-                <div>
-                  <label for="name">Name</label>
-                  <input id="name" autocomplete="given-name" placeholder="e.g. Stephen King" required />
+          <!-- Sidebar end -->
+          <div class="wizard-form__steps">
+            <form action="">
+              <!-- Step 1 start -->
+              <div class="wizard-form__step">
+                <div class="stack-default">
+                  <h2>Personal info</h2>
+                  <p>Please provide your name, email address, and phone number.</p>
                 </div>
 
-                <div>
-                  <label for="email">Email Address</label>
-                  <input id="email" autocomplete="email" placeholder="e.g. stephenking@lorem.com" required />
+                <div class="wizard-form__body stack-default">
+                  <div>
+                    <label for="name">Name</label>
+                    <input
+                      id="name"
+                      autocomplete="given-name"
+                      placeholder="e.g. Stephen King"
+                      required
+                    />
+                  </div>
+
+                  <div>
+                    <label for="email">Email Address</label>
+                    <input
+                      id="email"
+                      autocomplete="email"
+                      placeholder="e.g. stephenking@lorem.com"
+                      required
+                    />
+                  </div>
+
+                  <div>
+                    <label for="phone">Phone Number</label>
+                    <input
+                      id="phone"
+                      autocomplete="tel"
+                      placeholder="e.g. +1 234 567 890"
+                      required
+                    />
+                  </div>
                 </div>
 
-                <div>
-                  <label for="phone">Phone Number</label>
-                  <input id="phone" autocomplete="tel" placeholder="e.g. +1 234 567 890" required />
+                <div class="wizard-form__footer">
+                  <button type="button" class="button button--primary button--next">
+                    Next step
+                  </button>
                 </div>
               </div>
+              <!-- Step 1 end -->
 
-              <div class="wizard-form__footer">
-                <button type="button" class="button button--primary button--next">Next step</button>
-              </div>
+              <!-- Step 2 start -->
+              <div hidden class="wizard-form__step">
+                <div class="stack-default">
+                  <h2>Select your plan</h2>
+                  <p>You have the option of monthly or yearly billing.</p>
+                </div>
 
-            </div>
-            <!-- Step 1 end -->
-
-            <!-- Step 2 start -->
-            <div hidden class="wizard-form__step">
-              <div class="stack-default">
-                <h2>Select your plan</h2>
-                <p>You have the option of monthly or yearly billing.</p>
-              </div>
-
-              <fieldset class="wizard-form__body plan-picker">
-                <legend>Plan</legend>
-                <label>
-                  <input class="visually-hidden" type="radio" name="plan" value="arcane" checked>
-                  <div class="input-tile" data-type="radio">
-                    <img src="./assets/images/icon-arcade.svg" alt="">
-                    <div class="input-tile__content">
-                      <p class="input-tile__plan">Arcade</p>
-                      <p class="input-tile__price">$9/mo</p>
+                <fieldset class="wizard-form__body plan-picker">
+                  <legend>Plan</legend>
+                  <label>
+                    <input
+                      class="visually-hidden"
+                      type="radio"
+                      name="plan"
+                      value="arcane"
+                      checked
+                    />
+                    <div class="input-tile" data-type="radio">
+                      <img src="./assets/images/icon-arcade.svg" alt="" />
+                      <div class="input-tile__content">
+                        <p class="input-tile__plan">Arcade</p>
+                        <p class="input-tile__price">$9/mo</p>
+                      </div>
                     </div>
-                  </div>
-                </label>
+                  </label>
 
-                <label>
-                  <input class="visually-hidden" type="radio" name="plan" value="advanced">
-                  <div class="input-tile" data-type="radio">
-                    <img src="./assets/images/icon-advanced.svg" alt="">
-                    <div class="input-tile__content">
-                      <p class="input-tile__plan">Advanced</p>
-                      <p class="input-tile__price">$12/mo</p>
+                  <label>
+                    <input class="visually-hidden" type="radio" name="plan" value="advanced" />
+                    <div class="input-tile" data-type="radio">
+                      <img src="./assets/images/icon-advanced.svg" alt="" />
+                      <div class="input-tile__content">
+                        <p class="input-tile__plan">Advanced</p>
+                        <p class="input-tile__price">$12/mo</p>
+                      </div>
                     </div>
-                  </div>
-                </label>
+                  </label>
 
-                <label>
-                  <input class="visually-hidden" type="radio" name="plan" value="pro">
-                  <div class="input-tile" data-type="radio">
-                    <img src="./assets/images/icon-pro.svg" alt="">
-                    <div class="input-tile__content">
-                      <p class="input-tile__plan">Pro</p>
-                      <p class="input-tile__price">$15/mo</p>
+                  <label>
+                    <input class="visually-hidden" type="radio" name="plan" value="pro" />
+                    <div class="input-tile" data-type="radio">
+                      <img src="./assets/images/icon-pro.svg" alt="" />
+                      <div class="input-tile__content">
+                        <p class="input-tile__plan">Pro</p>
+                        <p class="input-tile__price">$15/mo</p>
+                      </div>
                     </div>
-                  </div>
-                </label>
-              </fieldset>
+                  </label>
+                </fieldset>
 
-              <div class="switch-container">
-                <label class="switch">
-                  <span>Monthly</span>
-                  <input type="checkbox" role="switch" class="switch-input"
-                    aria-label="Toggle billing frequency, currently Monthly">
-                  <span class="switch-track">
-                    <span class="switch-thumb"></span>
-                  </span>
-                  <span>Yearly</span>
-                </label>
+                <div class="switch-container">
+                  <label class="switch">
+                    <span>Monthly</span>
+                    <input
+                      type="checkbox"
+                      role="switch"
+                      class="switch-input"
+                      aria-label="Toggle billing frequency, currently Monthly"
+                    />
+                    <span class="switch-track">
+                      <span class="switch-thumb"></span>
+                    </span>
+                    <span>Yearly</span>
+                  </label>
+                </div>
+
+                <div class="wizard-form__footer">
+                  <button type="button" class="button button--tertiary button--prev">
+                    Go back
+                  </button>
+                  <button type="button" class="button button--primary button--next">
+                    Next step
+                  </button>
+                </div>
               </div>
+              <!-- Step 2 end -->
 
-              <div class="wizard-form__footer">
-                <button type="button" class="button button--tertiary button--prev">Go back</button>
-                <button type="button" class="button button--primary button--next">Next step</button>
-              </div>
-            </div>
-            <!-- Step 2 end -->
+              <!-- Step 3 start -->
+              <div hidden class="wizard-form__step text">
+                <div class="stack-default">
+                  <h2>Pick add-ons</h2>
+                  <p>Add-ons help enhance your gaming experience.</p>
+                </div>
 
-            <!-- Step 3 start -->
-            <div hidden class="wizard-form__step text">
-              <div class="stack-default">
-                <h2>Pick add-ons</h2>
-                <p>Add-ons help enhance your gaming experience.</p>
-              </div>
-
-              <fieldset class="wizard-form__body stack-default">
-                <legend>Add-ons</legend>
-                <label>
-                  <input class="visually-hidden" type="checkbox">
-                  <div class="input-tile" data-type="checkbox">
-                    <span class="custom-indicator"></span>
-                    <div class="input-tile__content">
-                      <p>Online service</span>
-                      <p>Access to multiplayer games</p>
+                <fieldset class="wizard-form__body stack-default">
+                  <legend>Add-ons</legend>
+                  <label>
+                    <input class="visually-hidden" type="checkbox" />
+                    <div class="input-tile" data-type="checkbox">
+                      <span class="custom-indicator"></span>
+                      <div class="input-tile__content">
+                        <p>Online service</p>
+                        <p>Access to multiplayer games</p>
+                      </div>
+                      <span class="addon-price">+$1/mo</span>
                     </div>
-                    <span class="addon-price">+$1/mo</span>
-                  </div>
-                </label>
+                  </label>
 
-                <label>
-                  <input class="visually-hidden" type="checkbox">
-                  <div class="input-tile" data-type="checkbox">
-                    <span class="custom-indicator"></span>
-                    <div class="input-tile__content">
-                      <p>Larger storage</p>
-                      <p>Extra 1TB of cloud save</p>
+                  <label>
+                    <input class="visually-hidden" type="checkbox" />
+                    <div class="input-tile" data-type="checkbox">
+                      <span class="custom-indicator"></span>
+                      <div class="input-tile__content">
+                        <p>Larger storage</p>
+                        <p>Extra 1TB of cloud save</p>
+                      </div>
+                      <div class="addon-price">+$2/mo</div>
                     </div>
-                    <div class="addon-price">+$2/mo</div>
-                  </div>
-                </label>
+                  </label>
 
-                <label>
-                  <input class="visually-hidden" type="checkbox">
-                  <div class="input-tile" data-type="checkbox">
-                    <span class="custom-indicator"></span>
-                    <div class="input-tile__content">
-                      <p>Customizable Profile</p>
-                      <p>Custom theme on your profile</p>
+                  <label>
+                    <input class="visually-hidden" type="checkbox" />
+                    <div class="input-tile" data-type="checkbox">
+                      <span class="custom-indicator"></span>
+                      <div class="input-tile__content">
+                        <p>Customizable Profile</p>
+                        <p>Custom theme on your profile</p>
+                      </div>
+                      <div class="addon-price">+$2/mo</div>
                     </div>
-                    <div class="addon-price">+$2/mo</div>
-                  </div>
-                </label>
-              </fieldset>
-              <div class="wizard-form__footer">
-                <button type="button" class="button button--tertiary button--prev">Go back</button>
-                <button type="button" class="button button--primary button--next">Next step</button>
+                  </label>
+                </fieldset>
+                <div class="wizard-form__footer">
+                  <button type="button" class="button button--tertiary button--prev">
+                    Go back
+                  </button>
+                  <button type="button" class="button button--primary button--next">
+                    Next step
+                  </button>
+                </div>
               </div>
-            </div>
-            <!-- Step 3 end -->
+              <!-- Step 3 end -->
 
-            <!-- Step 4 start -->
-            <div hidden class="wizard-form__step">
-              <div class="stack-default">
-                <h2>Finishing up</h2>
-                <p>Double-check everything looks OK before confirming.</p>
-              </div>
+              <!-- Step 4 start -->
+              <div hidden class="wizard-form__step">
+                <div class="stack-default">
+                  <h2>Finishing up</h2>
+                  <p>Double-check everything looks OK before confirming.</p>
+                </div>
 
-              <div class="wizard-form__body summary">
-                <div class="stack-default summary__detail">
+                <div class="wizard-form__body summary">
+                  <div class="stack-default summary__detail">
+                    <div class="summary__plan">
+                      <div class="repel">
+                        <div class="summary__plan-description">Arcane (Monthly)</div>
+                        <div class="summary__plan-price">+$10</div>
+                      </div>
+                    </div>
 
-                  <div class="summary__plan">
+                    <hr class="stack-exception" />
                     <div class="repel">
-                      <div class="summary__plan-description">Arcane (Monthly)</div>
-                      <div class="summary__plan-price">+$10</div>
+                      <div class="summary__addons-description">Online service</div>
+                      <div class="summary__addons-price">+$10</div>
+                    </div>
+                    <div class="repel">
+                      <div class="summary__addons-description">Larger storage</div>
+                      <div class="summary__addons-price">+$20</div>
                     </div>
                   </div>
 
-                  <hr class="stack-exception">
-                  <div class="repel">
-                    <div class="summary__addons-description">Online service</div>
-                    <div class="summary__addons-price">+$10</div>
-                  </div>
-                  <div class="repel">
-                    <div class="summary__addons-description">Larger storage</div>
-                    <div class="summary__addons-price">+$20</div>
-                  </div>
+                  <!-- Dynamically add subscription and add-on selections here -->
 
+                  <div class="repel summary__total">
+                    <span>Total (per month/year)</span>
+                    <span class="summary__total-price">Total</span>
+                  </div>
                 </div>
 
-                <!-- Dynamically add subscription and add-on selections here -->
-
-                <div class="repel summary__total">
-                  <span>Total (per month/year)</span>
-                  <span class="summary__total-price">Total</span>
+                <div class="wizard-form__footer">
+                  <button type="button" class="button button--tertiary button--prev">
+                    Go back
+                  </button>
+                  <button type="submit" class="button button--secondary button--next">
+                    Confirm
+                  </button>
                 </div>
               </div>
+              <!-- Step 4 end -->
 
-              <div class="wizard-form__footer">
-                <button type="button" class="button button--tertiary button--prev">Go back</button>
-                <button type="submit" class="button button--secondary button--next">Confirm</button>
+              <!-- Step 5 start -->
+              <div hidden class="stack-large thank-you">
+                <img src="./assets/images/icon-thank-you.svg" alt="" />
+
+                <h2>Thank you!</h2>
+
+                <p>
+                  Thanks for confirming your subscription! We hope you have fun using our platform.
+                  If you ever need support, please feel free to email us at
+                  <a href="mailto:support@loremgaming.com">support@loremgaming.com</a>.
+                </p>
               </div>
-            </div>
-            <!-- Step 4 end -->
-
-            <!-- Step 5 start -->
-            <div hidden class="stack-large thank-you">
-
-              <img src="./assets/images/icon-thank-you.svg" alt="">
-
-              <h2>Thank you!</h2>
-
-              <p>
-                Thanks for confirming your subscription! We hope you have fun
-                using our platform. If you ever need support, please feel free
-                to email us at <a href="mailto:support@loremgaming.com">support@loremgaming.com</a>.
-              </p>
-            </div>
-            <!-- Step 5 end -->
-
-          </form>
+              <!-- Step 5 end -->
+            </form>
+          </div>
         </div>
       </div>
-    </div>
-  </main>
+    </main>
 
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-  <script type="module" src="/src/main.js"></script>
-</body>
-
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. Coded
+      by <a href="#">Your Name Here</a>.
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
