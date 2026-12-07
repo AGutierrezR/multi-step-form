@@ -62,6 +62,11 @@
   margin-right: auto;
 }
 
+.error-message {
+  font-size: var(--fs-label-default);
+  color: var(--text-danger);
+}
+
 .wizard-signup {
   display: grid;
   max-width: 940px;
@@ -186,6 +191,11 @@
     display: flex;
     flex-direction: column;
   }
+}
+
+input[aria-invalid="true"] {
+  outline-color: var(--border-danger);
+  border-color: var(--border-danger);
 }
 
 .wizard-form__step {

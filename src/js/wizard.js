@@ -1,3 +1,5 @@
+import { validateStep } from './validation';
+
 export function createWizard(root = document) {
   const state = { currentStep: 0 };
 
@@ -22,6 +24,12 @@ export function createWizard(root = document) {
 
   function next() {
     if (state.currentStep >= steps.length - 1) {
+      return false;
+    }
+
+    const step = steps[state.currentStep];
+
+    if (!validateStep(step)) {
       return false;
     }
 

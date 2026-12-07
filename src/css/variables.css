@@ -45,11 +45,13 @@
   --text-weakest: var(--color-purple-200);
 
   --text-placeholder: var(--color-grey-500);
+  --text-danger: var(--color-red-500);
 
   --border-brand-weak: var(--color-blue-200);
   --border-default: var(--color-grey-500);
   --border-weak: var(--color-purple-200);
   --border-weakest: var(--color-white);
+  --border-danger: var(--color-red-500);
 
   --radius-default: 4px;
   --radius-150: 12px;

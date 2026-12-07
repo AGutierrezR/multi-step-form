@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { createWizard } from '../src/js/wizard.js';
+import { fillStep1Fields } from './helpers/index.js';
 import fs from 'fs';
 import path from 'path';
 
@@ -39,7 +40,38 @@ describe('wizard', () => {
     });
   });
 
+  describe('step 1', () => {
+    it('does not advance when required fields are empty', () => {
+      const result = wizard.next();
+
+      expect(result).toBe(false);
+      expect(wizard.getState().currentStep).toBe(0);
+    });
+
+    it('advances when all required fields are valid', () => {
+      fillStep1Fields();
+
+      const result = wizard.next();
+
+      expect(result).toBe(true);
+      expect(wizard.getState().currentStep).toBe(1);
+    });
+
+    it('advances when all required fields are valid (custom values)', () => {
+      fillStep1Fields({ name: 'Jane Smith', email: 'jane@example.com', phone: '+1 987 654 321' });
+
+      const result = wizard.next();
+
+      expect(result).toBe(true);
+      expect(wizard.getState().currentStep).toBe(1);
+    });
+  });
+
   describe('navigation', () => {
+    beforeEach(() => {
+      fillStep1Fields();
+    });
+
     it('advances to next step when not at last', () => {
       const result = wizard.next();
 
@@ -119,6 +151,10 @@ describe('wizard', () => {
   });
 
   describe('button interactions', () => {
+    beforeEach(() => {
+      fillStep1Fields();
+    });
+
     it('advances when the next button is clicked', () => {
       const btn = document.querySelector('[data-wizard-action="next"]');
       btn.click();
@@ -162,4 +198,5 @@ describe('wizard', () => {
     });
   });
 });
+
 
